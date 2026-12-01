@@ -25,7 +25,7 @@
         {
           "id": "note-4933c196-f4da-47de-90b1-bc2f11a9a8cf",
           "text": "ARŞİV KAPISI",
-          "completed": false
+          "completed": true
         },
         {
           "id": "note-36faabb3-cc85-4345-b36f-fc6bd358f44a",
@@ -93,7 +93,7 @@
       "repeatUnit": "days",
       "repeatDays": [],
       "createdAt": "2026-10-16T14:03:17.645Z",
-      "updatedAt": "2026-12-01T05:58:26.445Z",
+      "updatedAt": "2026-12-01T05:58:28.774Z",
       "completedAt": null,
       "pinned": false,
       "archivedAt": null,
