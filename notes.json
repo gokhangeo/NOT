@@ -33,6 +33,11 @@
           "completed": true
         },
         {
+          "id": "note-a5191515-71ac-4c0e-820b-6a871aecaa39",
+          "text": "ARŞİV KAPISI ŞİFRELEME",
+          "completed": false
+        },
+        {
           "id": "note-b954ee93-0149-48c0-9eaa-c2707a144973",
           "text": "MESAİ TAKİP",
           "completed": false
@@ -81,11 +86,6 @@
           "id": "note-2f3a69af-e0a1-4393-9c24-9fe6aa40a38b",
           "text": "İSİMLİKLER",
           "completed": false
-        },
-        {
-          "id": "note-a5191515-71ac-4c0e-820b-6a871aecaa39",
-          "text": "ARŞİV KAPISI ŞİFRELEME",
-          "completed": false
         }
       ],
       "repeat": "none",
@@ -93,7 +93,7 @@
       "repeatUnit": "days",
       "repeatDays": [],
       "createdAt": "2026-10-16T14:03:17.645Z",
-      "updatedAt": "2026-12-01T05:58:20.930Z",
+      "updatedAt": "2026-12-01T05:58:26.445Z",
       "completedAt": null,
       "pinned": false,
       "archivedAt": null,
