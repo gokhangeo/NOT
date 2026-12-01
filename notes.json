@@ -81,6 +81,11 @@
           "id": "note-2f3a69af-e0a1-4393-9c24-9fe6aa40a38b",
           "text": "İSİMLİKLER",
           "completed": false
+        },
+        {
+          "id": "note-a5191515-71ac-4c0e-820b-6a871aecaa39",
+          "text": "ARŞİV KAPISI ŞİFRELEME",
+          "completed": false
         }
       ],
       "repeat": "none",
@@ -88,7 +93,7 @@
       "repeatUnit": "days",
       "repeatDays": [],
       "createdAt": "2026-10-16T14:03:17.645Z",
-      "updatedAt": "2026-11-29T19:37:26.111Z",
+      "updatedAt": "2026-12-01T05:58:20.930Z",
       "completedAt": null,
       "pinned": false,
       "archivedAt": null,
@@ -1281,7 +1286,7 @@
   "categoriesUpdatedAt": "1970-01-01T00:00:00.000Z",
   "settings": {
     "theme": "system",
-    "autoArchive": true
+    "autoArchive": false
   },
   "tombstones": []
 }
