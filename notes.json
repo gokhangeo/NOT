@@ -988,6 +988,11 @@
           "completed": false
         },
         {
+          "id": "note-a50b2233-cbfa-427d-bd62-84c94e0eb90e",
+          "text": "Konferans salonu koltukları ve ekran",
+          "completed": false
+        },
+        {
           "id": "note-beea036e-a215-40ee-b06a-ba4396b141ab",
           "text": "Karton pafta dolabı",
           "completed": false
@@ -1001,11 +1006,6 @@
           "id": "note-bb0dd339-0223-4622-8fb5-691ccf349f73",
           "text": "MUT:LAVABO TADİLATI-TEFRİŞAT ALINMASIN",
           "completed": false
-        },
-        {
-          "id": "note-a50b2233-cbfa-427d-bd62-84c94e0eb90e",
-          "text": "Konferans salonu koltukları ve ekran",
-          "completed": false
         }
       ],
       "repeat": "none",
@@ -1013,7 +1013,7 @@
       "repeatUnit": "days",
       "repeatDays": [],
       "createdAt": "2026-10-16T14:03:17.645Z",
-      "updatedAt": "2026-12-03T15:43:23.598Z",
+      "updatedAt": "2026-12-03T15:43:35.344Z",
       "completedAt": null,
       "pinned": false,
       "archivedAt": null,
