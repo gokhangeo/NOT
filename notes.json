@@ -498,7 +498,7 @@
         },
         {
           "text": "Karalarbahşiş yolların açılması-Refik başkan",
-          "completed": false,
+          "completed": true,
           "id": "sub-6"
         },
         {
@@ -513,7 +513,7 @@
         }
       ],
       "createdAt": "2026-07-02T14:16:08.035Z",
-      "updatedAt": "2026-12-04T05:54:10.194Z",
+      "updatedAt": "2026-12-04T05:54:20.177Z",
       "status": "Bekliyor",
       "dueDate": null,
       "startDate": null,
