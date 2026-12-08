@@ -452,8 +452,8 @@
           "completed": true
         },
         {
-          "id": "note-3b83f2e3-369b-4794-80c4-da2c2eaa935e",
-          "text": "2027 ihsle(Merkez, Erdemli, Tarsus)",
+          "id": "note-fce4ce19-553c-4b35-8a95-5502e9043974",
+          "text": "Silifke LİHKAB denetim",
           "completed": false
         },
         {
@@ -462,8 +462,8 @@
           "completed": true
         },
         {
-          "id": "note-0239fb83-d38c-47e0-8cb0-ede93c1731e7",
-          "text": "Orman tescil dosyaları",
+          "id": "note-3b83f2e3-369b-4794-80c4-da2c2eaa935e",
+          "text": "2027 ihsle(Merkez, Erdemli, Tarsus)",
           "completed": false
         },
         {
@@ -487,19 +487,24 @@
           "completed": true
         },
         {
+          "id": "note-0239fb83-d38c-47e0-8cb0-ede93c1731e7",
+          "text": "Orman tescil dosyaları",
+          "completed": false
+        },
+        {
           "id": "note-566e395e-08a7-45a4-8fcf-d425cc27e8cc",
           "text": "Erdemli(Doğusandal, Pınarbaşı, Koyuncu(Bölgeye yazıldı))",
           "completed": false
         },
         {
-          "text": "Silifke Jeneratör",
-          "completed": false,
-          "id": "sub-4"
-        },
-        {
           "text": "Karalarbahşiş yolların açılması-Refik başkan",
           "completed": true,
           "id": "sub-6"
+        },
+        {
+          "text": "Silifke Jeneratör",
+          "completed": false,
+          "id": "sub-4"
         },
         {
           "id": "note-e5178223-80de-450b-9f5f-28f6f4d77e1d",
@@ -510,15 +515,10 @@
           "id": "note-a11b7108-49cd-4062-8ba2-d0cba1baa455",
           "text": "22153431 sayılı yazı Keşif toplantı tutanağına eklenecek",
           "completed": false
-        },
-        {
-          "id": "note-fce4ce19-553c-4b35-8a95-5502e9043974",
-          "text": "Silifke LİHKAB denetim",
-          "completed": false
         }
       ],
       "createdAt": "2026-07-02T14:16:08.035Z",
-      "updatedAt": "2026-12-08T13:02:22.040Z",
+      "updatedAt": "2026-12-08T13:02:31.089Z",
       "status": "Bekliyor",
       "dueDate": null,
       "startDate": null,
