@@ -7,8 +7,8 @@
       "content": "",
       "category": "İş",
       "priority": "Yüksek",
-      "status": "Tamamlandı",
-      "completed": true,
+      "status": "Yapılacak",
+      "completed": false,
       "dueDate": "2026-12-09",
       "startDate": null,
       "alarmAt": "2026-12-21T19:36:00.000Z",
@@ -25,27 +25,27 @@
         {
           "id": "note-e9fb58d9-84de-4236-87e7-f6328511eb9a",
           "text": "Yıllık iş programı",
-          "completed": true
+          "completed": false
         },
         {
           "id": "note-6fabfa5d-5e1c-4a5a-b0fd-1638f68b7f67",
           "text": "Yıllık izin programı",
-          "completed": true
+          "completed": false
         },
         {
           "id": "note-1a7a5f28-d38d-4b95-8ba9-cc33e5826c17",
           "text": "İç genelge",
-          "completed": true
+          "completed": false
         },
         {
           "id": "note-b24724a5-e529-4106-a4b4-2258a493016b",
           "text": "Yıllık araç ve haftasonu olurları",
-          "completed": true
+          "completed": false
         },
         {
           "id": "note-5e5b30e4-5107-48de-988d-a5f0bfc2e8f6",
           "text": "Tarsus-Erdemli ihale",
-          "completed": true
+          "completed": false
         }
       ],
       "repeat": "none",
@@ -53,8 +53,8 @@
       "repeatUnit": "days",
       "repeatDays": [],
       "createdAt": "2026-12-09T19:34:39.488Z",
-      "updatedAt": "2026-12-09T19:37:36.556Z",
-      "completedAt": "2026-12-09T19:37:36.556Z",
+      "updatedAt": "2026-12-09T19:38:49.401Z",
+      "completedAt": null,
       "pinned": false,
       "archivedAt": null,
       "deletedAt": null,
