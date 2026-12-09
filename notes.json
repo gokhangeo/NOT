@@ -156,6 +156,11 @@
           "id": "note-bb0dd339-0223-4622-8fb5-691ccf349f73",
           "text": "MUT:LAVABO TADİLATI-TEFRİŞAT ALINMASIN",
           "completed": false
+        },
+        {
+          "id": "note-5c2781f9-d18c-4240-8ef7-80c0c86e3189",
+          "text": "Hava temizleyici",
+          "completed": false
         }
       ],
       "repeat": "none",
@@ -163,7 +168,7 @@
       "repeatUnit": "days",
       "repeatDays": [],
       "createdAt": "2026-10-16T14:03:17.645Z",
-      "updatedAt": "2026-12-08T11:44:03.570Z",
+      "updatedAt": "2026-12-09T19:42:01.717Z",
       "completedAt": null,
       "pinned": false,
       "archivedAt": null,
