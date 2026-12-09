@@ -512,8 +512,8 @@
           "completed": true
         },
         {
-          "id": "note-fce4ce19-553c-4b35-8a95-5502e9043974",
-          "text": "Silifke LİHKAB denetim",
+          "id": "note-0239fb83-d38c-47e0-8cb0-ede93c1731e7",
+          "text": "Orman tescil dosyaları",
           "completed": false
         },
         {
@@ -522,8 +522,8 @@
           "completed": true
         },
         {
-          "id": "note-3b83f2e3-369b-4794-80c4-da2c2eaa935e",
-          "text": "2027 ihsle(Merkez, Erdemli, Tarsus)",
+          "id": "note-fce4ce19-553c-4b35-8a95-5502e9043974",
+          "text": "Silifke LİHKAB denetim",
           "completed": false
         },
         {
@@ -547,8 +547,8 @@
           "completed": true
         },
         {
-          "id": "note-0239fb83-d38c-47e0-8cb0-ede93c1731e7",
-          "text": "Orman tescil dosyaları",
+          "id": "note-3b83f2e3-369b-4794-80c4-da2c2eaa935e",
+          "text": "2027 ihsle(Merkez, Erdemli, Tarsus)",
           "completed": false
         },
         {
@@ -578,7 +578,7 @@
         }
       ],
       "createdAt": "2026-07-02T14:16:08.035Z",
-      "updatedAt": "2026-12-08T13:02:31.089Z",
+      "updatedAt": "2026-12-09T19:37:53.032Z",
       "status": "Bekliyor",
       "dueDate": null,
       "startDate": null,
