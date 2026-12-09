@@ -253,11 +253,11 @@
       "repeatUnit": "days",
       "repeatDays": [],
       "createdAt": "2026-12-01T05:59:54.806Z",
-      "updatedAt": "2026-12-01T05:59:54.806Z",
+      "updatedAt": "2026-12-09T19:35:41.890Z",
       "completedAt": null,
       "pinned": false,
       "archivedAt": null,
-      "deletedAt": null,
+      "deletedAt": "2026-12-09T19:35:41.890Z",
       "recurrenceParent": null,
       "nextOccurrenceId": null
     },
