@@ -1,0 +1,32 @@
+workflows:
+  ios-ipa:
+    name: Ajandam iOS imzalı IPA
+    instance_type: mac_mini_m2
+    max_build_duration: 60
+    environment:
+      node: 20
+      xcode: latest
+      vars:
+        BUNDLE_ID: com.gokhangeo.ajandam
+      ios_signing:
+        distribution_type: ad_hoc   # App Store/TestFlight için: app_store
+        bundle_identifier: com.gokhangeo.ajandam
+    scripts:
+      - name: Web dosyalarını hazırla
+        script: |
+          mkdir -p www
+          cp -R index.html app.js core.js cloud-config.js google-config.js google.js gizlilik.html manifest.json styles.css sw.js notes.json icons www/
+      - name: Capacitor iOS projesi oluştur
+        script: |
+          npm init -y >/dev/null
+          npm i @capacitor/core@6 @capacitor/cli@6 @capacitor/ios@6
+          npx cap init Ajandam "$BUNDLE_ID" --web-dir www
+          npx cap add ios
+          npx cap sync ios
+      - name: İmza ayarlarını uygula
+        script: xcode-project use-profiles --project ios/App/App.xcodeproj
+      - name: Derle ve imzala
+        script: |
+          xcode-project build-ipa --workspace ios/App/App.xcworkspace --scheme App
+    artifacts:
+      - build/ios/ipa/*.ipa
