@@ -2,66 +2,6 @@
   "dataVersion": 5,
   "notes": [
     {
-      "id": "note-3e15346a-8561-4e12-8cf3-69211524b626",
-      "title": "2027",
-      "content": "",
-      "category": "İş",
-      "priority": "Yüksek",
-      "status": "Bekliyor",
-      "completed": false,
-      "dueDate": "2026-12-21",
-      "startDate": null,
-      "alarmAt": "2026-12-21T19:36:00.000Z",
-      "alarmTriggered": false,
-      "tags": [],
-      "waitingFor": "",
-      "waitingSince": "2026-12-09",
-      "checkDate": null,
-      "waitingNote": "",
-      "notes": "",
-      "links": [],
-      "attachments": [],
-      "subTasks": [
-        {
-          "id": "note-e9fb58d9-84de-4236-87e7-f6328511eb9a",
-          "text": "Yıllık iş programı",
-          "completed": false
-        },
-        {
-          "id": "note-6fabfa5d-5e1c-4a5a-b0fd-1638f68b7f67",
-          "text": "Yıllık izin programı",
-          "completed": false
-        },
-        {
-          "id": "note-1a7a5f28-d38d-4b95-8ba9-cc33e5826c17",
-          "text": "İç genelge",
-          "completed": false
-        },
-        {
-          "id": "note-b24724a5-e529-4106-a4b4-2258a493016b",
-          "text": "Yıllık araç ve haftasonu olurları",
-          "completed": false
-        },
-        {
-          "id": "note-5e5b30e4-5107-48de-988d-a5f0bfc2e8f6",
-          "text": "Tarsus-Erdemli ihale",
-          "completed": false
-        }
-      ],
-      "repeat": "none",
-      "repeatEvery": 1,
-      "repeatUnit": "days",
-      "repeatDays": [],
-      "createdAt": "2026-12-09T19:34:39.488Z",
-      "updatedAt": "2026-12-09T19:40:18.680Z",
-      "completedAt": null,
-      "pinned": false,
-      "archivedAt": null,
-      "deletedAt": null,
-      "recurrenceParent": null,
-      "nextOccurrenceId": null
-    },
-    {
       "id": "note-d5bc549c-776f-4770-a4c1-ea5cbeeb3fdb",
       "title": "BİNA",
       "content": "",
@@ -1200,6 +1140,66 @@
       "deletedAt": null,
       "recurrenceParent": null,
       "nextOccurrenceId": null
+    },
+    {
+      "id": "note-3e15346a-8561-4e12-8cf3-69211524b626",
+      "title": "2027",
+      "content": "",
+      "category": "İş",
+      "priority": "Yüksek",
+      "status": "Bekliyor",
+      "completed": false,
+      "dueDate": "2026-12-21",
+      "startDate": null,
+      "alarmAt": "2026-12-21T19:36:00.000Z",
+      "alarmTriggered": false,
+      "tags": [],
+      "waitingFor": "",
+      "waitingSince": "2026-12-09",
+      "checkDate": null,
+      "waitingNote": "",
+      "notes": "",
+      "links": [],
+      "attachments": [],
+      "subTasks": [
+        {
+          "id": "note-e9fb58d9-84de-4236-87e7-f6328511eb9a",
+          "text": "Yıllık iş programı",
+          "completed": false
+        },
+        {
+          "id": "note-6fabfa5d-5e1c-4a5a-b0fd-1638f68b7f67",
+          "text": "Yıllık izin programı",
+          "completed": false
+        },
+        {
+          "id": "note-1a7a5f28-d38d-4b95-8ba9-cc33e5826c17",
+          "text": "İç genelge",
+          "completed": false
+        },
+        {
+          "id": "note-b24724a5-e529-4106-a4b4-2258a493016b",
+          "text": "Yıllık araç ve haftasonu olurları",
+          "completed": false
+        },
+        {
+          "id": "note-5e5b30e4-5107-48de-988d-a5f0bfc2e8f6",
+          "text": "Tarsus-Erdemli ihale",
+          "completed": false
+        }
+      ],
+      "repeat": "none",
+      "repeatEvery": 1,
+      "repeatUnit": "days",
+      "repeatDays": [],
+      "createdAt": "2026-12-09T19:34:39.488Z",
+      "updatedAt": "2026-12-09T19:40:18.680Z",
+      "completedAt": null,
+      "pinned": false,
+      "archivedAt": null,
+      "deletedAt": null,
+      "recurrenceParent": null,
+      "nextOccurrenceId": null
     }
   ],
   "categories": [
@@ -1281,7 +1281,7 @@
   ],
   "categoriesUpdatedAt": "1970-01-01T00:00:00.000Z",
   "settings": {
-    "theme": "light",
+    "theme": "system",
     "autoArchive": false
   },
   "tombstones": [
@@ -1299,7 +1299,7 @@
     },
     {
       "id": "note-fd16fac0-45e9-4e84-834f-9132955348ef",
-      "deletedAt": "2026-12-09T19:38:24.115Z"
+      "deletedAt": "2026-12-10T19:59:48.116Z"
     }
   ]
 }
