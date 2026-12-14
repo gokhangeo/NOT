@@ -1193,11 +1193,11 @@
       "repeatUnit": "days",
       "repeatDays": [],
       "createdAt": "2026-12-09T19:34:39.488Z",
-      "updatedAt": "2026-12-09T19:40:18.680Z",
+      "updatedAt": "2026-12-14T13:42:27.790Z",
       "completedAt": null,
       "pinned": false,
       "archivedAt": null,
-      "deletedAt": null,
+      "deletedAt": "2026-12-14T13:42:27.789Z",
       "recurrenceParent": null,
       "nextOccurrenceId": null
     }
@@ -1281,7 +1281,7 @@
   ],
   "categoriesUpdatedAt": "1970-01-01T00:00:00.000Z",
   "settings": {
-    "theme": "dark",
+    "theme": "system",
     "autoArchive": false
   },
   "tombstones": [
