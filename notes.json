@@ -1126,6 +1126,11 @@
           "id": "note-2c1d8a43-d587-4625-8780-c8e9ea25e91b",
           "text": "EKDİKLİKTEN İADE EDİLEN İŞLEMLERDE EKSİKLİK TAMAMLANMAMA SÜRESİ",
           "completed": false
+        },
+        {
+          "id": "note-8426ebe4-52e7-4bcf-b257-f811ed9fa5eb",
+          "text": "Zeytinlik",
+          "completed": false
         }
       ],
       "repeat": "none",
@@ -1133,7 +1138,7 @@
       "repeatUnit": "days",
       "repeatDays": [],
       "createdAt": "2026-11-09T07:11:36.872Z",
-      "updatedAt": "2026-11-29T19:37:40.755Z",
+      "updatedAt": "2026-12-18T05:47:56.594Z",
       "completedAt": null,
       "pinned": false,
       "archivedAt": null,
