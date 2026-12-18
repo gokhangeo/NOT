@@ -34,7 +34,7 @@
         {
           "id": "note-fce4ce19-553c-4b35-8a95-5502e9043974",
           "text": "Silifke LİHKAB denetim",
-          "completed": false
+          "completed": true
         },
         {
           "id": "note-9fb5aeb6-feb7-42d3-8eec-22abc810dc66",
@@ -88,7 +88,7 @@
         }
       ],
       "createdAt": "2026-07-02T14:16:08.035Z",
-      "updatedAt": "2026-12-09T19:37:53.032Z",
+      "updatedAt": "2026-12-18T05:48:16.619Z",
       "status": "Bekliyor",
       "dueDate": null,
       "startDate": null,
