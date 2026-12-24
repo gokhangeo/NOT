@@ -955,7 +955,7 @@
         {
           "id": "note-b954ee93-0149-48c0-9eaa-c2707a144973",
           "text": "MESAİ TAKİP",
-          "completed": false
+          "completed": true
         },
         {
           "id": "note-6e64e86e-7921-4c08-8fcf-44e43ab22aac",
@@ -1023,7 +1023,7 @@
       "repeatUnit": "days",
       "repeatDays": [],
       "createdAt": "2026-10-16T14:03:17.645Z",
-      "updatedAt": "2026-12-15T05:40:10.817Z",
+      "updatedAt": "2026-12-24T08:58:20.690Z",
       "completedAt": null,
       "pinned": false,
       "archivedAt": null,
@@ -1286,7 +1286,7 @@
   ],
   "categoriesUpdatedAt": "1970-01-01T00:00:00.000Z",
   "settings": {
-    "theme": "dark",
+    "theme": "system",
     "autoArchive": false
   },
   "tombstones": [
