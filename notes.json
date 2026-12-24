@@ -1016,6 +1016,11 @@
           "id": "note-5c2781f9-d18c-4240-8ef7-80c0c86e3189",
           "text": "Hava temizleyici",
           "completed": false
+        },
+        {
+          "id": "note-6d92c3fa-fb2b-4cb6-8d12-69de52ece09a",
+          "text": "Başvuru ekranları",
+          "completed": false
         }
       ],
       "repeat": "none",
@@ -1023,7 +1028,7 @@
       "repeatUnit": "days",
       "repeatDays": [],
       "createdAt": "2026-10-16T14:03:17.645Z",
-      "updatedAt": "2026-12-24T08:58:20.690Z",
+      "updatedAt": "2026-12-24T08:58:53.361Z",
       "completedAt": null,
       "pinned": false,
       "archivedAt": null,
