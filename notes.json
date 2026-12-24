@@ -1026,6 +1026,11 @@
           "id": "note-df715f32-3a90-4c33-9e32-0d0f7525e835",
           "text": "Eksik koltuk sandalye",
           "completed": false
+        },
+        {
+          "id": "note-3bf87626-f09d-42a9-b918-031128a1b344",
+          "text": "Arşiv cam kenarları alçı",
+          "completed": false
         }
       ],
       "repeat": "none",
@@ -1033,7 +1038,7 @@
       "repeatUnit": "days",
       "repeatDays": [],
       "createdAt": "2026-10-16T14:03:17.645Z",
-      "updatedAt": "2026-12-24T08:59:24.735Z",
+      "updatedAt": "2026-12-24T08:59:44.544Z",
       "completedAt": null,
       "pinned": false,
       "archivedAt": null,
