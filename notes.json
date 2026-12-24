@@ -1031,6 +1031,11 @@
           "id": "note-3bf87626-f09d-42a9-b918-031128a1b344",
           "text": "Arşiv cam kenarları alçı",
           "completed": false
+        },
+        {
+          "id": "note-bdce1c64-f565-46dc-96ff-cd6ee722d62d",
+          "text": "Bariyerin elektriğini",
+          "completed": false
         }
       ],
       "repeat": "none",
@@ -1038,7 +1043,7 @@
       "repeatUnit": "days",
       "repeatDays": [],
       "createdAt": "2026-10-16T14:03:17.645Z",
-      "updatedAt": "2026-12-24T08:59:44.544Z",
+      "updatedAt": "2026-12-24T09:00:57.741Z",
       "completedAt": null,
       "pinned": false,
       "archivedAt": null,
