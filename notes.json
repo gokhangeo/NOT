@@ -1021,6 +1021,11 @@
           "id": "note-6d92c3fa-fb2b-4cb6-8d12-69de52ece09a",
           "text": "Başvuru ekranları",
           "completed": false
+        },
+        {
+          "id": "note-df715f32-3a90-4c33-9e32-0d0f7525e835",
+          "text": "Eksik koltuk sandalye",
+          "completed": false
         }
       ],
       "repeat": "none",
@@ -1028,7 +1033,7 @@
       "repeatUnit": "days",
       "repeatDays": [],
       "createdAt": "2026-10-16T14:03:17.645Z",
-      "updatedAt": "2026-12-24T08:58:53.361Z",
+      "updatedAt": "2026-12-24T08:59:24.735Z",
       "completedAt": null,
       "pinned": false,
       "archivedAt": null,
