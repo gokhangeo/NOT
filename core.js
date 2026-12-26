@@ -45,6 +45,19 @@
       repeatDays:(Array.isArray(n.repeatDays)?n.repeatDays:[]).map(Number).filter(x=>Number.isInteger(x)&&x>=0&&x<=6),
       recurrenceParent:n.recurrenceParent||null, nextOccurrenceId:n.nextOccurrenceId||null};
   };
+  // A quick-entry session updates only its own record, retaining every other field and record.
+  function quickParts(value) {
+    const text=String(value).trim(),line=text.split(/\r?\n/)[0];
+    return {title:line.slice(0,120),content:text===line&&line.length<=120?'':line.length<=120?text.slice(line.length).replace(/^\r?\n/,''):text};
+  }
+  function writeQuickNote(state,sessionId,lastText,value,now=new Date()) {
+    const text=String(value).trim();if(!text)return null;
+    const previous=state.notes.find(n=>n.id===sessionId),prior=quickParts(lastText||'');
+    const conflict=previous&&(previous.deletedAt||previous.archivedAt||previous.title!==prior.title||previous.content!==prior.content);
+    const note=previous&&!conflict?previous:null,parts=quickParts(text),iso=now.toISOString();
+    if(note){Object.assign(note,parts,{updatedAt:iso});return note.id;}
+    const id=uid();state.notes.unshift(normalize({id,...parts,category:'Diğer',priority:'Normal',createdAt:iso,updatedAt:iso}));return id;
+  }
   function migrate(input) {
     const list = Array.isArray(input) ? input : input && Array.isArray(input.notes) ? input.notes : null;
     if (!list) throw new Error('Geçerli not listesi bulunamadı.');
@@ -85,7 +98,7 @@
   }
   function sortNotes(notes, mode='smart', today=day()) {
     const weight=n=>{const b=bucket(n,today);return !active(n)?9:b==='overdue'?n.priority==='Acil'?0:1:b==='today'?n.priority==='Acil'?2:3:delta(due(n),today)>0&&delta(due(n),today)<=7&&['Acil','Yüksek'].includes(n.priority)?4:n.status==='Bekliyor'?5:b==='undated'?7:6;};
-    return [...notes].sort((a,b)=>Number(b.pinned)-Number(a.pinned)||(mode==='newest'? Date.parse(b.createdAt)-Date.parse(a.createdAt):mode==='oldest'?Date.parse(a.createdAt)-Date.parse(b.createdAt):mode==='date'?(due(a)||'9999').localeCompare(due(b)||'9999'):mode==='priority'?PRIORITIES.indexOf(a.priority)-PRIORITIES.indexOf(b.priority):mode==='alpha'?a.title.localeCompare(b.title,'tr'):weight(a)-weight(b)||(due(a)||'9999').localeCompare(due(b)||'9999')||PRIORITIES.indexOf(a.priority)-PRIORITIES.indexOf(b.priority))||a.title.localeCompare(b.title,'tr'));
+    return [...notes].sort((a,b)=>Number(b.pinned)-Number(a.pinned)||(mode==='recent'?Date.parse(b.updatedAt)-Date.parse(a.updatedAt):mode==='newest'? Date.parse(b.createdAt)-Date.parse(a.createdAt):mode==='oldest'?Date.parse(a.createdAt)-Date.parse(b.createdAt):mode==='date'?(due(a)||'9999').localeCompare(due(b)||'9999'):mode==='priority'?PRIORITIES.indexOf(a.priority)-PRIORITIES.indexOf(b.priority):mode==='alpha'?a.title.localeCompare(b.title,'tr'):weight(a)-weight(b)||(due(a)||'9999').localeCompare(due(b)||'9999')||PRIORITIES.indexOf(a.priority)-PRIORITIES.indexOf(b.priority))||a.title.localeCompare(b.title,'tr'));
   }
   function monthShift(s, months) {const d=date(s), target=d.getDate();d.setDate(1);d.setMonth(d.getMonth()+months);const end=new Date(d.getFullYear(),d.getMonth()+1,0).getDate();d.setDate(Math.min(target,end));return day(d);}
   function nextDate(n, today=day()) {
@@ -124,5 +137,6 @@
       if(state.settings.autoArchive&&n.completedAt&&n.completed&&!n.archivedAt&&!n.deletedAt&&delta(day(n.completedAt),today)<=-7){n.archivedAt=now.toISOString();n.updatedAt=now.toISOString();changed=true;}return true;});return changed;
   }
   const csv = notes => '\uFEFF'+[['Başlık','Açıklama','Kategori','Öncelik','Durum','Oluşturma Tarihi','Son Tarih','Tamamlanma Tarihi','Etiketler'],...notes.map(n=>[n.title,n.content,n.category,n.priority,n.status,n.createdAt,n.dueDate||'',n.completedAt||'',n.tags.join(', ')])].map(row=>row.map(v=>'"'+String(v).replace(/^[=+@-]/,"'$&").replace(/"/g,'""')+'"').join(';')).join('\r\n');
-  return {KEY,LEGACY,STATUSES,PRIORITIES,DEFAULT_CATEGORIES,COLORS,uid,fold,day,date,plusDay,delta,normalize,migrate,load,active,due,bucket,matches,sortNotes,monthShift,nextDate,complete,merge,housekeeping,csv};
+  return {KEY,LEGACY,STATUSES,PRIORITIES,DEFAULT_CATEGORIES,COLORS,uid,quickParts,writeQuickNote,fold,day,date,plusDay,delta,normalize,migrate,load,active,due,bucket,matches,sortNotes,monthShift,nextDate,complete,merge,housekeeping,csv};
 });
+
